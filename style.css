@@ -1,0 +1,638 @@
+/*
+ * Color Palette: Warm Kraft & Crimson Keepsake
+ * - Neutral Background (Warm Cream / Kraft Paper): #F5EFE6
+ * - Card / Scrap Paper Surface: #FFFBF5
+ * - Soft Kraft Accent Strip / Tape: #E6D7C3
+ * - Primary Brand & CTA Color (Deep Crimson): #A62639
+ * - Secondary Accent Color (Gingham Rose): #D96B78
+ * - Primary Text & Ink Color (Espresso Brown): #241914
+ * - Muted Secondary Text: #5A463C
+ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #F5EFE6;
+    color: #241914;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+::selection {
+    background-color: #D96B78;
+    color: #FFFBF5;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: #A62639;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Consistent Max-Width Container */
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Typography Hierarchy */
+h1,
+h2,
+h3,
+.brand-title,
+.footer-brand {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #241914;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 16px;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+p {
+    max-width: 58ch;
+    margin-bottom: 16px;
+}
+
+/* Sticky Header & Mobile-First Navigation */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #FFFBF5;
+    border-bottom: 2px dashed #D96B78;
+}
+
+.nav-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    gap: 12px;
+}
+
+.brand-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #A62639;
+    letter-spacing: 0.5px;
+}
+
+.brand-title:hover {
+    text-decoration: none;
+    color: #241914;
+}
+
+.menu-toggle {
+    display: inline-block;
+    background-color: #A62639;
+    color: #FFFBF5;
+    border: 2px solid #241914;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.menu-toggle:hover {
+    background-color: #241914;
+}
+
+.navbar {
+    display: none;
+    width: 100%;
+    padding-top: 10px;
+    border-top: 1px dashed #E6D7C3;
+}
+
+.navbar.open {
+    display: block;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-link {
+    display: block;
+    padding: 8px 12px;
+    border-radius: 6px;
+    color: #241914;
+    font-weight: 700;
+}
+
+.nav-link:hover {
+    background-color: #E6D7C3;
+    text-decoration: none;
+}
+
+.nav-link.active {
+    background-color: #A62639;
+    color: #FFFBF5;
+}
+
+/* Buttons & CTAs */
+.btn {
+    display: inline-block;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid #241914;
+}
+
+.btn:hover {
+    text-decoration: none;
+}
+
+.btn-primary {
+    background-color: #A62639;
+    color: #FFFBF5;
+}
+
+.btn-primary:hover {
+    background-color: #241914;
+    color: #FFFBF5;
+}
+
+.btn-secondary {
+    background-color: #D96B78;
+    color: #241914;
+}
+
+.btn-secondary:hover {
+    background-color: #241914;
+    color: #FFFBF5;
+}
+
+.btn-outline {
+    background-color: #FFFBF5;
+    color: #241914;
+}
+
+.btn-outline:hover {
+    background-color: #E6D7C3;
+}
+
+/* Scrapbook Tags & Tape Details */
+.scrap-tag {
+    display: inline-block;
+    background-color: #E6D7C3;
+    color: #241914;
+    border: 1px dashed #241914;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.tape-strip {
+    width: 84px;
+    height: 18px;
+    background-color: #E6D7C3;
+    border-left: 1px dashed #241914;
+    border-right: 1px dashed #241914;
+    margin: -22px auto 12px auto;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 44px 0;
+    border-bottom: 2px dashed #D96B78;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.lead-text {
+    font-size: 17px;
+    color: #5A463C;
+}
+
+.cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.hero-feature-card,
+.craft-card {
+    background-color: #FFFBF5;
+    border: 2px solid #241914;
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: 4px 4px 0 rgb(36, 25, 20);
+}
+
+.craft-card:hover {
+    background-color: #FFF8EE;
+    box-shadow: 6px 6px 0 #A62639;
+}
+
+.hero-feature-card img,
+.craft-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #E6D7C3;
+}
+
+.paired-photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.paired-photos img {
+    height: 240px;
+}
+
+.card-body {
+    padding-top: 14px;
+}
+
+.craft-desc {
+    color: #5A463C;
+    margin-bottom: 10px;
+}
+
+.handwritten-note {
+    background-color: #F5EFE6;
+    border-left: 3px solid #D96B78;
+    padding: 8px 12px;
+    font-style: italic;
+    font-size: 15px;
+    color: #241914;
+    margin-bottom: 14px;
+}
+
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Page Banners & Sections */
+.page-banner {
+    padding: 40px 0 32px 0;
+    background-color: #FFFBF5;
+    border-bottom: 2px dashed #D96B78;
+}
+
+.steps-section,
+.highlights-section,
+.gallery-section,
+.about-section,
+.table-section,
+.contact-section,
+.note-banner {
+    padding: 48px 0;
+}
+
+.alt-paper-bg {
+    background-color: #EFE5D8;
+    border-top: 2px dashed #D96B78;
+    border-bottom: 2px dashed #D96B78;
+}
+
+.section-heading {
+    margin-bottom: 28px;
+}
+
+.section-intro {
+    color: #5A463C;
+}
+
+/* How to Claim Steps (Flexbox) */
+.steps-flex {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.step-card {
+    flex: 1;
+    background-color: #FFFBF5;
+    border: 2px dashed #A62639;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.step-badge {
+    display: inline-block;
+    background-color: #A62639;
+    color: #FFFBF5;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 3px 10px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/* Spacious Card Grid */
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+}
+
+.section-footer-cta {
+    margin-top: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* Scrap Paper Boxes & About / Contact Grids */
+.scrap-paper-box {
+    background-color: #FFFBF5;
+    border: 2px solid #241914;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 4px 4px 0 #D96B78;
+}
+
+.about-grid,
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+}
+
+.studio-facts-list,
+.contact-details-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.cta-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Semantic Craft Table */
+.table-wrapper {
+    overflow-x: auto;
+    background-color: #FFFBF5;
+    border: 2px solid #241914;
+    border-radius: 10px;
+}
+
+.craft-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.craft-table th,
+.craft-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #E6D7C3;
+}
+
+.craft-table thead th {
+    background-color: #A62639;
+    color: #FFFBF5;
+}
+
+.craft-table tbody tr:nth-of-type(even) {
+    background-color: #F5EFE6;
+}
+
+.craft-table tfoot td {
+    background-color: #E6D7C3;
+    font-weight: 700;
+}
+
+/* Form Styling */
+.inquiry-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label,
+.field-legend {
+    font-weight: 700;
+    color: #241914;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"] {
+    padding: 10px 12px;
+    border: 2px solid #241914;
+    border-radius: 6px;
+    background-color: #F5EFE6;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 16px;
+    color: #241914;
+}
+
+.form-group input[type="color"] {
+    width: 72px;
+    height: 40px;
+    border: 2px solid #241914;
+    border-radius: 6px;
+    background-color: #FFFBF5;
+    cursor: pointer;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.radio-label,
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.form-feedback {
+    font-weight: 700;
+    color: #A62639;
+    margin-bottom: 0;
+}
+
+/* Clipboard Toast Banner */
+.copy-status {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    left: 16px;
+    max-width: 440px;
+    margin: 0 auto;
+    background-color: #241914;
+    color: #FFFBF5;
+    border: 2px solid #D96B78;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-weight: 700;
+    display: none;
+    z-index: 200;
+}
+
+.copy-status.visible {
+    display: block;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #241914;
+    color: #F5EFE6;
+    padding: 40px 0 24px 0;
+    border-top: 4px solid #A62639;
+}
+
+.footer-brand {
+    font-size: 24px;
+    font-weight: 700;
+    color: #FFFBF5;
+    margin-bottom: 10px;
+}
+
+.footer-heading {
+    font-weight: 700;
+    color: #D96B78;
+    margin-bottom: 10px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px dashed #5A463C;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-links a {
+    color: #F5EFE6;
+}
+
+.footer-links a:hover {
+    color: #D96B78;
+}
+
+.footer-bottom {
+    padding-top: 18px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    max-width: none;
+    margin: 0 auto;
+    font-weight: 700;
+    color: #E6D7C3;
+}
+
+/* Tablet Breakpoint (768px) */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 42px;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .navbar {
+        display: block;
+        width: auto;
+        padding-top: 0;
+        border-top: none;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .steps-flex {
+        flex-direction: row;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+}
+
+/* Desktop Breakpoint (1024px+) */
+@media (min-width: 1024px) {
+    .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+    }
+}
