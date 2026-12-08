@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Order &amp; Contact | vixx_studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="brand-title">vixx_studio</a>
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+                Menu
+            </button>
+            <nav id="main-nav" class="navbar" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="crafts.html" class="nav-link">Charms &amp; Florals</a></li>
+                    <li><a href="zines.html" class="nav-link">Zines &amp; Wish Tins</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link active">Custom Order</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="scrap-tag">Always Open for Inquiries</p>
+                <h1>DM to Claim or Request a Custom Craft</h1>
+                <p class="lead-text">
+                    Fill out the quick custom slip below to check your details and copy a ready-to-paste DM note, or tap straight through to Instagram.
+                </p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container contact-grid">
+                <!-- Left Column: Direct Studio Links -->
+                <article class="scrap-paper-box">
+                    <h2>Direct Studio Channels</h2>
+                    <p>
+                        vixx_studio is an online-only studio based in India. Because there is no physical storefront, inquiries are always open!
+                    </p>
+
+                    <ul class="contact-details-list">
+                        <li>
+                            <strong>Instagram (Fastest for Claims):</strong><br>
+                            <a href="https://www.instagram.com/vixx_studio?cnvx=MW1lYmt6M3Nmbmo1" target="_blank" rel="noopener noreferrer">
+                                instagram.com/vixx_studio
+                            </a>
+                        </li>
+                        <li>
+                            <strong>Phone / WhatsApp Inquiries:</strong><br>
+                            <a href="tel:7013329697">7013329697</a>
+                        </li>
+                        <li>
+                            <strong>Studio Availability:</strong><br>
+                            Online-only &bull; Always open for DMs and custom orders
+                        </li>
+                    </ul>
+
+                    <div class="cta-stack">
+                        <a href="https://www.instagram.com/vixx_studio?cnvx=MW1lYmt6M3Nmbmo1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            Open Instagram DM
+                        </a>
+                        <a href="tel:7013329697" class="btn btn-secondary">
+                            Call 7013329697
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Right Column: Custom Craft Inquiry Form -->
+                <article class="scrap-paper-box">
+                    <h2>Custom Craft Inquiry Slip</h2>
+                    <p>Complete your idea below to validate your request, copy a formatted DM message, or send via email.</p>
+
+                    <form id="contact-form" class="inquiry-form" action="mailto:nishkalarachakonda@gmail.com" method="post" novalidate>
+                        <div class="form-group">
+                            <label for="customer-name">Your Name</label>
+                            <input type="text" id="customer-name" name="customerName" minlength="2" maxlength="50" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-email">Your Email</label>
+                            <input type="email" id="customer-email" name="customerEmail" required>
+                        </div>
+
+                        <div class="form-group">
+                            <span class="field-legend">Choose a Craft Type</span>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="craftType" value="Clay Charm / Phone Strap" checked>
+                                    Clay Charm / Phone Strap
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="craftType" value="Pipe-Cleaner Lily Bouquet">
+                                    Pipe-Cleaner Lily Bouquet
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="craftType" value="WISH Candle Tin / Memory Zine">
+                                    WISH Candle Tin / Memory Zine
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="craftType" value="Crochet Choker / Button Hair Pins">
+                                    Crochet Choker / Button Hair Pins
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="preferred-color">Preferred Accent Color</label>
+                            <input type="color" id="preferred-color" name="preferredColor" value="#A62639">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="custom-idea">Custom Details or Occasion</label>
+                            <input type="text" id="custom-idea" name="customIdea" minlength="5" maxlength="140" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="gift-wrap" name="giftWrap" value="Yes">
+                                Include a handwritten gift note
+                            </label>
+                        </div>
+
+                        <div class="card-actions">
+                            <button type="submit" class="btn btn-primary">Check &amp; Prepare DM</button>
+                        </div>
+
+                        <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+                    </form>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <div id="copy-status" class="copy-status" role="status" aria-live="polite"></div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <p class="footer-brand">vixx_studio</p>
+                <p>Handmade clay charms, pipe-cleaner florals, wish tins &amp; zines. Based in India (Online-Only &bull; Always Open).</p>
+            </div>
+            <div>
+                <p class="footer-heading">Quick Pages</p>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="crafts.html">Charms &amp; Florals</a></li>
+                    <li><a href="zines.html">Zines &amp; Wish Tins</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Custom Order</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="footer-heading">DM &amp; Contact</p>
+                <ul class="footer-links">
+                    <li><a href="https://www.instagram.com/vixx_studio?cnvx=MW1lYmt6M3Nmbmo1" target="_blank" rel="noopener noreferrer">Instagram: @vixx_studio</a></li>
+                    <li><a href="tel:7013329697">Call / WhatsApp: 7013329697</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>website by nishkala siri.R</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
